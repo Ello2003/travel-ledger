@@ -6903,6 +6903,376 @@
   "trash": {
     "trips": [
       {
+        "id": "trip_msbnl1ad_8_lhexx",
+        "name": "Santorini",
+        "year": 2024,
+        "status": "completed",
+        "budget": 4000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_1_l2o42",
+            "description": "NCL - JHR",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 305.5
+          },
+          {
+            "id": "exp_msbnl1ad_2_1ov0u",
+            "description": "Altamar Suites",
+            "category": "Hotels",
+            "quantity": 7,
+            "unitCost": 212
+          },
+          {
+            "id": "exp_msbnl1ad_3_y0mqs",
+            "description": "Airport Transfers",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 24
+          },
+          {
+            "id": "exp_msbnl1ad_4_iid4v",
+            "description": "City Tax",
+            "category": "Misc",
+            "quantity": 1,
+            "unitCost": 10
+          },
+          {
+            "id": "exp_msbnl1ad_5_0csz3",
+            "description": "Euros",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 300
+          },
+          {
+            "id": "exp_msbnl1ad_6_ctzy4",
+            "description": "Card Spending",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 1500
+          },
+          {
+            "id": "exp_msbnl1ad_7_ezk7n",
+            "description": "Catamaran",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 143
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "Greece",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325249
+      },
+      {
+        "id": "trip_msbnl1ad_e_08j05",
+        "name": "London",
+        "year": 2024,
+        "status": "completed",
+        "budget": 1000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_9_12cfg",
+            "description": "NCL - LDN",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 115
+          },
+          {
+            "id": "exp_msbnl1ad_a_idkkk",
+            "description": "Westbourne Hotel",
+            "category": "Hotels",
+            "quantity": 2,
+            "unitCost": 235.26
+          },
+          {
+            "id": "exp_msbnl1ad_b_d47zx",
+            "description": "Tube",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 25
+          },
+          {
+            "id": "exp_msbnl1ad_c_ist3g",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 400
+          },
+          {
+            "id": "exp_msbnl1ad_d_sa2sw",
+            "description": "Stevie Nicks Tickets",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 119.95
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "United Kingdom",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325249
+      },
+      {
+        "id": "trip_msbnl1ad_m_975kp",
+        "name": "Paris",
+        "year": 2025,
+        "status": "completed",
+        "budget": 2500,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_f_gc6j7",
+            "description": "NCL - CDG",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 254.71
+          },
+          {
+            "id": "exp_msbnl1ad_g_x203f",
+            "description": "Hotel Les Deux Girafes",
+            "category": "Hotels",
+            "quantity": 4,
+            "unitCost": 182.25
+          },
+          {
+            "id": "exp_msbnl1ad_h_5a27l",
+            "description": "Les Deux to CDG",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 53.8
+          },
+          {
+            "id": "exp_msbnl1ad_i_66zeb",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 4,
+            "unitCost": 193.18
+          },
+          {
+            "id": "exp_msbnl1ad_j_vq8hj",
+            "description": "City Tax",
+            "category": "Misc",
+            "quantity": 4,
+            "unitCost": 15
+          },
+          {
+            "id": "exp_msbnl1ad_k_mh0mx",
+            "description": "Louvre",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 19.29
+          },
+          {
+            "id": "exp_msbnl1ad_l_bcdf8",
+            "description": "Uber Home",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 21.18
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "France",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325249
+      },
+      {
+        "id": "trip_msbnl1ad_q_ixxeq",
+        "name": "Liverpool — Springsteen",
+        "year": 2025,
+        "status": "completed",
+        "budget": 1000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_n_c3803",
+            "description": "NCL - LIV",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 59.29
+          },
+          {
+            "id": "exp_msbnl1ad_o_vpy4c",
+            "description": "Quest Apartments",
+            "category": "Hotels",
+            "quantity": 2,
+            "unitCost": 204.1
+          },
+          {
+            "id": "exp_msbnl1ad_p_or9az",
+            "description": "Bruce Springsteen Tickets",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 105.75
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "United Kingdom",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325250
+      },
+      {
+        "id": "trip_msbnl1ad_11_mtldm",
+        "name": "Italy — didn't happen",
+        "year": 2025,
+        "status": "cancelled",
+        "budget": 4000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_r_sk3dz",
+            "description": "MAN - FCO",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 330
+          },
+          {
+            "id": "exp_msbnl1ad_s_3fl91",
+            "description": "Florence Hotel",
+            "category": "Hotels",
+            "quantity": 4,
+            "unitCost": 200
+          },
+          {
+            "id": "exp_msbnl1ad_t_ajwgx",
+            "description": "Rome Hotel",
+            "category": "Hotels",
+            "quantity": 3,
+            "unitCost": 200
+          },
+          {
+            "id": "exp_msbnl1ad_u_tsqy3",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 7,
+            "unitCost": 300
+          },
+          {
+            "id": "exp_msbnl1ad_v_jho36",
+            "description": "Tuscany",
+            "category": "Excursions",
+            "quantity": 1,
+            "unitCost": 200
+          },
+          {
+            "id": "exp_msbnl1ad_w_vrjym",
+            "description": "Wineries",
+            "category": "Excursions",
+            "quantity": 1,
+            "unitCost": 200
+          },
+          {
+            "id": "exp_msbnl1ad_x_es5re",
+            "description": "Parking",
+            "category": "Misc",
+            "quantity": 1,
+            "unitCost": 90
+          },
+          {
+            "id": "exp_msbnl1ad_y_alim5",
+            "description": "Airport to Rome",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 50
+          },
+          {
+            "id": "exp_msbnl1ad_z_coly6",
+            "description": "Train to Florence",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 100
+          },
+          {
+            "id": "exp_msbnl1ad_10_74wvl",
+            "description": "Train to Rome",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 100
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "Italy",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325250
+      },
+      {
+        "id": "trip_msbnl1ad_14_63tp5",
+        "name": "Brugge",
+        "year": 2026,
+        "status": "upcoming",
+        "budget": 2000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_msbnl1ad_12_ocgfi",
+            "description": "MAN - Brugge Flights",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 250
+          },
+          {
+            "id": "exp_msbnl1ad_13_6eghs",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 2,
+            "unitCost": 300
+          }
+        ],
+        "planItems": [],
+        "timelineMode": null,
+        "research": [],
+        "packingList": [],
+        "country": "Belgium",
+        "countryGuessed": true,
+        "createdAt": 1785666256069,
+        "updatedAt": 1785666256069,
+        "deletedAt": 1785666325251
+      },
+      {
         "id": "trip_muoa6zge_4_xi9fr",
         "name": "London (copy)",
         "year": 2027,
@@ -6927,9 +7297,1197 @@
         "updatedAt": 1790783390462,
         "timelineManualOrder": false,
         "deletedAt": 1790800930302
+      },
+      {
+        "id": "trip_ms9g79qh_8_lc9sb",
+        "name": "Santorini",
+        "year": 2024,
+        "status": "completed",
+        "budget": 4000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_1_ie97y",
+            "description": "NCL - JHR",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 305.5,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_2_flbhx",
+            "description": "Altamar Suites",
+            "category": "Hotels",
+            "quantity": 7,
+            "unitCost": 212,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_3_al64v",
+            "description": "Airport Transfers",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 24,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_4_q8xxo",
+            "description": "City Tax",
+            "category": "Misc",
+            "quantity": 1,
+            "unitCost": 10,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_5_0j2pj",
+            "description": "Euros",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 300,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_6_54qcs",
+            "description": "Card Spending",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 1500,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_7_ljcu3",
+            "description": "Catamaran",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 143,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785532924169,
+        "packingList": [],
+        "country": "Greece",
+        "countryGuessed": true,
+        "mapEmbedUrl": "",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9g79qh_e_y0tq4",
+        "name": "London",
+        "year": 2024,
+        "status": "completed",
+        "budget": 1000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_9_gcs4e",
+            "description": "NCL - LDN",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 115,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_a_hchl9",
+            "description": "Westbourne Hotel",
+            "category": "Hotels",
+            "quantity": 2,
+            "unitCost": 235.26,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_b_bmnpq",
+            "description": "Tube",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 25,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_c_zcq67",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 1,
+            "unitCost": 400,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_d_pd6f5",
+            "description": "Stevie Nicks Tickets",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 119.95,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785532924169,
+        "packingList": [],
+        "country": "United Kingdom",
+        "countryGuessed": true,
+        "mapEmbedUrl": "https://www.google.com/maps/d/embed?mid=1agtFV4DvC-eE9MuhqqB5i3a2XWuJ0e4&hl=en&ehbc=2E312F",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9g79qh_m_f4vz9",
+        "name": "Paris",
+        "year": 2025,
+        "status": "completed",
+        "budget": 2500,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_f_ie40d",
+            "description": "NCL - CDG",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 254.71,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_g_pqihu",
+            "description": "Hotel Les Deux Girafes",
+            "category": "Hotels",
+            "quantity": 4,
+            "unitCost": 182.25,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_h_y9wco",
+            "description": "Les Deux to CDG",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 53.8,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_i_duksv",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 4,
+            "unitCost": 193.18,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_j_whdd0",
+            "description": "City Tax",
+            "category": "Misc",
+            "quantity": 4,
+            "unitCost": 15,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_k_0j68t",
+            "description": "Louvre",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 19.29,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_l_hhlp2",
+            "description": "Uber Home",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 21.18,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785532924169,
+        "packingList": [],
+        "country": "France",
+        "countryGuessed": true,
+        "mapEmbedUrl": "",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9g79qh_q_oggtn",
+        "name": "Liverpool — Springsteen",
+        "year": 2025,
+        "status": "completed",
+        "budget": 1000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_n_c2gdb",
+            "description": "NCL - LIV",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 59.29,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_o_ldata",
+            "description": "Quest Apartments",
+            "category": "Hotels",
+            "quantity": 2,
+            "unitCost": 204.1,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_p_1tjox",
+            "description": "Bruce Springsteen Tickets",
+            "category": "Excursions",
+            "quantity": 2,
+            "unitCost": 105.75,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785532924169,
+        "packingList": [],
+        "country": "United Kingdom",
+        "countryGuessed": true,
+        "mapEmbedUrl": "",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9g79qh_11_kwuzd",
+        "name": "Italy",
+        "year": 2025,
+        "status": "cancelled",
+        "budget": 4000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_r_smexi",
+            "description": "MAN - FCO",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 330,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_s_scysz",
+            "description": "Florence Hotel",
+            "category": "Hotels",
+            "quantity": 4,
+            "unitCost": 200,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_t_v2s4j",
+            "description": "Rome Hotel",
+            "category": "Hotels",
+            "quantity": 3,
+            "unitCost": 200,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_u_470ex",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 7,
+            "unitCost": 300,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_v_ak8pi",
+            "description": "Tuscany",
+            "category": "Excursions",
+            "quantity": 1,
+            "unitCost": 200,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_w_5d2g5",
+            "description": "Wineries",
+            "category": "Excursions",
+            "quantity": 1,
+            "unitCost": 200,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_x_drnri",
+            "description": "Parking",
+            "category": "Misc",
+            "quantity": 1,
+            "unitCost": 90,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_y_c7h7q",
+            "description": "Airport to Rome",
+            "category": "Transportation",
+            "quantity": 2,
+            "unitCost": 50,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_z_yzdlm",
+            "description": "Train to Florence",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 100,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_10_uf8qf",
+            "description": "Train to Rome",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 100,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785629065908,
+        "packingList": [],
+        "country": "Italy",
+        "countryGuessed": true,
+        "mapEmbedUrl": "",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9g79qh_14_mvqhc",
+        "name": "Brugge",
+        "year": 2026,
+        "status": "upcoming",
+        "budget": 2000,
+        "startDate": null,
+        "endDate": null,
+        "travelers": 2,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9g79qh_12_5tduz",
+            "description": "MAN - Brugge Flights",
+            "category": "Flights",
+            "quantity": 2,
+            "unitCost": 250,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9g79qh_13_epd8d",
+            "description": "Spends",
+            "category": "Spends",
+            "quantity": 2,
+            "unitCost": 300,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [],
+        "timelineMode": "days",
+        "research": [],
+        "createdAt": 1785532924169,
+        "updatedAt": 1785532924169,
+        "packingList": [],
+        "country": "Belgium",
+        "countryGuessed": true,
+        "mapEmbedUrl": "",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
+      },
+      {
+        "id": "trip_ms9gp16e_1_0n81d",
+        "name": "London",
+        "year": 2026,
+        "status": "upcoming",
+        "budget": 400,
+        "startDate": "2026-08-04",
+        "endDate": "2026-08-05",
+        "travelers": 1,
+        "notes": "",
+        "expenses": [
+          {
+            "id": "exp_ms9gq7ki_4_h6nvy",
+            "description": "Mimis Soho",
+            "category": "Hotels",
+            "quantity": 1,
+            "unitCost": 110,
+            "notes": "",
+            "rating": null
+          },
+          {
+            "id": "exp_ms9gqg8t_6_gl0pt",
+            "description": "NCL - KGX",
+            "category": "Transportation",
+            "quantity": 1,
+            "unitCost": 110,
+            "notes": "",
+            "rating": null
+          }
+        ],
+        "planItems": [
+          {
+            "id": "plan_ms9hgwxd_1_hliwu",
+            "sheet": "Hotels",
+            "name": "Mimis Hotel Soho",
+            "status": "booked",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": "14:00",
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "Soho",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Hotels",
+            "estimateOriginal": {
+              "name": "Mimis Hotel Soho",
+              "sheet": "Hotels",
+              "category": "Hotels",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hi1u3_3_hk0ah",
+            "sheet": "Transport / Transfers",
+            "name": "Train",
+            "status": "booked",
+            "date": "2026-08-04",
+            "endDate": "2026-08-04",
+            "time": "12:45",
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "Kings Cross",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Transportation",
+            "estimateOriginal": {
+              "name": "Train",
+              "sheet": "Transport / Transfers",
+              "category": "Transportation",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hmrao_5_ofzbr",
+            "sheet": "Coffee Shops",
+            "name": "The Wolseley Cafe",
+            "status": "idea",
+            "date": null,
+            "endDate": null,
+            "time": "13:30",
+            "dayNumber": 1,
+            "dayNumberEnd": null,
+            "location": "Piccadilly",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "The Wolseley Cafe",
+              "sheet": "Coffee Shops",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [
+              {
+                "id": "link_mu5zq45b_1_xpuck",
+                "label": "",
+                "url": "https://www.thewolseleypiccadilly.com"
+              }
+            ],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hnnxo_8_ktset",
+            "sheet": "Activities",
+            "name": "Cartier",
+            "status": "booked",
+            "date": null,
+            "endDate": null,
+            "time": "16:00",
+            "dayNumber": 1,
+            "dayNumberEnd": null,
+            "location": "Old Bond Street",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "Cartier",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hqw3x_a_5vu6k",
+            "sheet": "Activities",
+            "name": "Suit Supply",
+            "status": "booked",
+            "date": null,
+            "endDate": null,
+            "time": "15:00",
+            "dayNumber": 1,
+            "dayNumberEnd": null,
+            "location": "Vigo Street",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "Suit Supply",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hre6k_c_o88i1",
+            "sheet": "Activities",
+            "name": "Suit Supply",
+            "status": "booked",
+            "date": null,
+            "endDate": null,
+            "time": "17:00",
+            "dayNumber": 1,
+            "dayNumberEnd": null,
+            "location": "Vigo Street",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "Suit Supply",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hvo3c_m_stgl6",
+            "sheet": "Bars",
+            "name": "Founders Arms",
+            "status": "idea",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "South Bank",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "Founders Arms",
+              "sheet": "Bars",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hye8z_q_gbrp5",
+            "sheet": "Restaurants",
+            "name": "Bancone - Golden Square",
+            "status": "booked",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": "20:30",
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "8-10 Lower James Street, London W1F 9EL",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "Bancone - Golden Square",
+              "sheet": "Restaurants",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9hzba7_t_bypiz",
+            "sheet": "Restaurants",
+            "name": "Randall and Aubin",
+            "status": "booked",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": "21:00",
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "16 Brewer Street, London, England W1F 0SQ",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "Randall and Aubin",
+              "sheet": "Restaurants",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9i29qi_y_xvvih",
+            "sheet": "Activities",
+            "name": "Rivet and Hide",
+            "status": "idea",
+            "date": null,
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "https://rivetandhide.com/gbp/the-real-mccoys-2-pack-t-shirt-white",
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "Rivet and Hide",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [
+              {
+                "id": "link_mu5zq45b_2_oq4pb",
+                "label": "",
+                "url": "https://rivetandhide.com/gbp/whitesville-2-pack-t-shirt-white"
+              }
+            ],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9iuphx_1_37qid",
+            "sheet": "Activities",
+            "name": "C Gars",
+            "status": "idea",
+            "date": null,
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "St James",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "C Gars",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9j26ju_3_iro5i",
+            "sheet": "Activities",
+            "name": "St Pauls",
+            "status": "idea",
+            "date": null,
+            "endDate": null,
+            "time": "18:00",
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "St Pauls",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9j2v8u_5_0u7wm",
+            "sheet": "Activities",
+            "name": "Millennium Bridge",
+            "status": "idea",
+            "date": null,
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "",
+            "estimateQuantity": 1,
+            "estimateCategory": "Excursions",
+            "estimateOriginal": {
+              "name": "Millennium Bridge",
+              "sheet": "Activities",
+              "category": "Excursions",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_ms9k3wpp_7_ow2z4",
+            "sheet": "Bars",
+            "name": "Old Compton Brasserie",
+            "status": "idea",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "36 – 38 Old Compton St, London W1D 4TT",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "Happy Hour - 12 - 5 Spritz. Martinis After 8",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "Old Compton Brasserie",
+              "sheet": "Bars",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [
+              {
+                "id": "link_mu5zq45b_3_k9urj",
+                "label": "",
+                "url": "https://static1.squarespace.com/static/6021eb1cf94c921352b95829/t/6a4e0c67334ebe4e77da0946/1783499879426/OCB+BAR+MENU+JUL+2026.pdf"
+              }
+            ],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          },
+          {
+            "id": "plan_msa9g3ti_z_yticq",
+            "sheet": "Bars",
+            "name": "Royal George",
+            "status": "idea",
+            "date": "2026-08-04",
+            "endDate": null,
+            "time": null,
+            "dayNumber": null,
+            "dayNumberEnd": null,
+            "location": "133 Charing Cross",
+            "cost": null,
+            "linkedExpenseId": null,
+            "notes": "£8 Sprtiz [4PM - 7PM]",
+            "_start": 0,
+            "_span": 1,
+            "estimateQuantity": 1,
+            "estimateCategory": "Food & Drink",
+            "estimateOriginal": {
+              "name": "Royal George",
+              "sheet": "Bars",
+              "category": "Food & Drink",
+              "quantity": 1,
+              "cost": null
+            },
+            "links": [],
+            "visited": false,
+            "actualNotes": "",
+            "actualRating": null,
+            "actualExpenseId": null
+          }
+        ],
+        "timelineMode": "dates",
+        "research": [
+          {
+            "id": "res_msa9atyq_v_dlrcu",
+            "sheet": "Bars",
+            "name": "Founders Arms",
+            "address": "52 Hopton St, London SE1 9JH",
+            "lat": null,
+            "lng": null,
+            "priceLevel": null,
+            "priority": 4,
+            "estCost": null,
+            "notes": "",
+            "status": "researching",
+            "linkedPlanItemId": null,
+            "createdAt": 1785581799218,
+            "links": []
+          }
+        ],
+        "createdAt": 1785533752886,
+        "updatedAt": 1785666538892,
+        "packingList": [
+          {
+            "id": "pack_msa8n1yn_4_f0stn",
+            "category": "Electronics",
+            "name": "Phone charger",
+            "qty": 1,
+            "packed": false
+          },
+          {
+            "id": "pack_msa8n1yn_6_180xe",
+            "category": "Electronics",
+            "name": "Headphones",
+            "qty": 1,
+            "packed": false
+          },
+          {
+            "id": "pack_msai2xsd_3_5mz2k",
+            "category": "Health",
+            "name": "Venlafaxine",
+            "qty": 1,
+            "packed": false
+          },
+          {
+            "id": "pack_msai32qy_5_h7ziy",
+            "category": "Misc",
+            "name": "Cartier Ring",
+            "qty": 1,
+            "packed": false
+          },
+          {
+            "id": "pack_msai3b3p_7_u580a",
+            "category": "Misc",
+            "name": "Cigar",
+            "qty": 1,
+            "packed": false
+          },
+          {
+            "id": "pack_msai77id_a_1ypl6",
+            "category": "Misc",
+            "name": "Physical Cards",
+            "qty": 1,
+            "packed": false
+          }
+        ],
+        "country": "United Kingdom",
+        "countryGuessed": false,
+        "mapEmbedUrl": "https://www.google.com/maps/d/embed?mid=1agtFV4DvC-eE9MuhqqB5i3a2XWuJ0e4&hl=en&ehbc=2E312F",
+        "manualEstimates": [],
+        "hiddenSheets": [],
+        "sectionMapUrls": {},
+        "isArchived": false,
+        "timelineManualOrder": true,
+        "documents": [],
+        "luggageBags": [],
+        "outfits": [],
+        "hauls": [],
+        "loungeVisits": [],
+        "tripNotes": {
+          "entries": [],
+          "clips": [],
+          "pins": [],
+          "practical": {
+            "currency": "",
+            "safety": "",
+            "emergency": "",
+            "apps": []
+          },
+          "legacyMigrated": true
+        },
+        "deletedAt": 1796777821520
       }
     ],
     "expenses": [
+      {
+        "id": "trash_msbnr3ik_1_ca7xs",
+        "tripId": "trip_ms9gp16e_1_0n81d",
+        "tripName": "London",
+        "expense": {
+          "id": "exp_msbnn3ff_18_rjgyl",
+          "description": "test",
+          "category": "Flights",
+          "quantity": 1,
+          "unitCost": 2
+        },
+        "deletedAt": 1785666538892
+      },
       {
         "id": "trash_muyljm8u_6_wtt74",
         "tripId": "trip_ms9g79qh_14_mvqhc",
@@ -7030,6 +8588,12 @@
     ]
   },
   "activityLog": [
+    {
+      "id": "log_mxff4g29_2_vb7bu",
+      "ts": 1796777821520,
+      "action": "github-pulled",
+      "detail": "Replaced active trips from the configured GitHub backup"
+    },
     {
       "id": "log_mw79uzqg_1q_bflvr",
       "ts": 1794108470632,
@@ -8223,12 +9787,6 @@
       "ts": 1790783390462,
       "action": "trip-duplicated",
       "detail": "Duplicated \"London\" as \"London (copy)\""
-    },
-    {
-      "id": "log_muoa1co8_e_sc378",
-      "ts": 1790783127656,
-      "action": "expense-deleted",
-      "detail": "Removed \"Walker Slater\" (£595.00) from London"
     }
   ]
 }
